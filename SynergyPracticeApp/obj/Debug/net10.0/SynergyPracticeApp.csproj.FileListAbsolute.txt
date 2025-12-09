@@ -1,0 +1,14 @@
+D:\Рабочий стол\SynergyPractice\SynergyPracticeApp\bin\Debug\net10.0\SynergyPracticeApp.exe
+D:\Рабочий стол\SynergyPractice\SynergyPracticeApp\bin\Debug\net10.0\SynergyPracticeApp.deps.json
+D:\Рабочий стол\SynergyPractice\SynergyPracticeApp\bin\Debug\net10.0\SynergyPracticeApp.runtimeconfig.json
+D:\Рабочий стол\SynergyPractice\SynergyPracticeApp\bin\Debug\net10.0\SynergyPracticeApp.dll
+D:\Рабочий стол\SynergyPractice\SynergyPracticeApp\bin\Debug\net10.0\SynergyPracticeApp.pdb
+D:\Рабочий стол\SynergyPractice\SynergyPracticeApp\obj\Debug\net10.0\SynergyPracticeApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Рабочий стол\SynergyPractice\SynergyPracticeApp\obj\Debug\net10.0\SynergyPracticeApp.AssemblyInfoInputs.cache
+D:\Рабочий стол\SynergyPractice\SynergyPracticeApp\obj\Debug\net10.0\SynergyPracticeApp.AssemblyInfo.cs
+D:\Рабочий стол\SynergyPractice\SynergyPracticeApp\obj\Debug\net10.0\SynergyPracticeApp.csproj.CoreCompileInputs.cache
+D:\Рабочий стол\SynergyPractice\SynergyPracticeApp\obj\Debug\net10.0\SynergyPracticeApp.dll
+D:\Рабочий стол\SynergyPractice\SynergyPracticeApp\obj\Debug\net10.0\refint\SynergyPracticeApp.dll
+D:\Рабочий стол\SynergyPractice\SynergyPracticeApp\obj\Debug\net10.0\SynergyPracticeApp.pdb
+D:\Рабочий стол\SynergyPractice\SynergyPracticeApp\obj\Debug\net10.0\SynergyPracticeApp.genruntimeconfig.cache
+D:\Рабочий стол\SynergyPractice\SynergyPracticeApp\obj\Debug\net10.0\ref\SynergyPracticeApp.dll
